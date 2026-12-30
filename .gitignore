@@ -1,0 +1,26 @@
+# Real keys. Only the empty example is shared.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Installed packages and build output
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+logs/
+
+# Computer and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local leftovers
+_to_delete/
+*.tar.gz

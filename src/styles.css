@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Geist";
+  src: url("./fonts/geist.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Each colour here becomes a Tailwind class, such as bg-paper or text-ink-muted. */
+@theme {
+  --font-sans: "Geist", system-ui, sans-serif;
+
+  --color-paper: #f7f4ec;
+  --color-surface: #fffdf8;
+  --color-ink: #1e221e;
+  --color-ink-muted: #5c6259;
+  --color-line: #dcd8cb;
+  --color-control-line: #85897e;
+
+  --color-green: #1b4a33;
+  --color-green-dark: #0c2a1c;
+  --color-green-soft: #dde8df;
+  --color-amber-soft: #ffe9b8;
+  --color-amber-ink: #4a3200;
+  --color-red-ink: #9a2a1c;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
